@@ -17,7 +17,7 @@ Transitioning from banking operations into software engineering, with a focus on
 |---|---|---|
 | [Personal Expense Tracker API](https://github.com/dharmendrasaini-tech/expense-tracker-api) | REST API with CRUD operations, category filtering, expenditure summaries, request validation and 92 passing automated tests. | Python, FastAPI, Pydantic, Pytest |
 
-
+|---|---|---|
 | [Task Manager API](https://github.com/dharmendrasaini-tech/practice-01-task-manager) | Modular REST API with CRUD operations, status filtering, request validation and 34 passing automated tests. | Python, FastAPI, Pydantic, Pytest |
 
 ## Engineering Focus
