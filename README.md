@@ -1,53 +1,36 @@
-
 # Python Backend Developer
 
-Transitioning from banking operations into software engineering, with a focus on building reliable, maintainable and well-tested backend applications.
+I worked in banking operations and now build backend applications with Python. My main project is based on an operational problem I encountered during my previous work.
+
+## Main Project: AgentHub
+
+A backend application for managing banking field agents and their technical support issues. Staff can register issues, assign responsibility to other staff members, and track each issue through its resolution.
+
+[Live API](https://agenthub-ihfk.onrender.com/docs) (the first request can take about a minute) | [Source Code](https://github.com/dharmendrasaini-tech/agenthub)
+
+- 23 REST API endpoints built with FastAPI and backed by PostgreSQL (5 relational tables).
+- JWT-based authentication with Argon2 password hashing.
+- Role-based access control, with admin-only staff creation and updates.
+- Issue lifecycle management with `REGISTERED`, `IN_PROGRESS` and `RESOLVED` states.
+- 138 automated tests using Pytest.
+- Docker containerization and deployment on Render with Neon PostgreSQL.
+
+## Other Project
+
+[Expense Tracker API](https://github.com/dharmendrasaini-tech/expense-tracker-api): A REST API featuring CRUD operations, category filtering, spending summaries and request validation. Includes 92 automated tests. Built with Python, FastAPI, Pydantic and Pytest.
 
 ## Technical Skills
 
 - **Programming:** Python
-- **Backend Development:** FastAPI, REST APIs
-- **Data Validation:** Pydantic
+- **Query Language:** SQL
+- **Backend:** FastAPI, REST APIs, Pydantic
+- **Authentication:** JWT, Argon2 password hashing
+- **Database:** PostgreSQL, psycopg
 - **Testing:** Pytest, HTTPX
-- **Version Control:** Git, GitHub
-- **Currently Learning:** SQL, PostgreSQL, Database Integration
+- **Tools & Deployment:** Git, GitHub, Docker, Render
 
-## Current Project
+## Contact
 
-### AgentHub — Field Agent Support & Issue Management System
+Open to junior Python Backend Developer and Backend Developer Trainee roles.
 
-**Status:** In Development
-
-A backend application designed to manage field agents, device assignments, technical support issues, troubleshooting workflows and issue escalations across a multi-branch banking network.
-
-Inspired by real-world operational challenges encountered during my professional experience in banking.
-
-**Planned Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic, Pytest
-
-**Engineering Focus:**
-- Layered application architecture
-- Relational database design
-- Role-based access control
-- Issue lifecycle and escalation management
-- Transactional integrity
-- Automated testing
-
-## Completed Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [Personal Expense Tracker API](https://github.com/dharmendrasaini-tech/expense-tracker-api) | Independently developed REST API with CRUD operations, category filtering, expenditure summaries, request validation and 92 passing automated tests. | Python, FastAPI, Pydantic, Pytest |
-| [Task Manager API](https://github.com/dharmendrasaini-tech/practice-01-task-manager) | Modular REST API with CRUD operations, status filtering, request validation and 34 passing automated tests. | Python, FastAPI, Pydantic, Pytest |
-
-## Engineering Focus
-
-- Modular application architecture
-- Separation of concerns
-- REST API design
-- Data validation and error handling
-- Unit and integration testing
-- Clean and maintainable code
-
-## Career Interests
-
-Open to junior Python backend developer roles, backend engineering trainee positions and paid software development internships.
+[LinkedIn](YOUR_LINKEDIN_LINK)
