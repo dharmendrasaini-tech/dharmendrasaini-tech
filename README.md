@@ -33,4 +33,4 @@ A backend application for managing banking field agents and their technical supp
 
 Open to junior Python Backend Developer and Backend Developer Trainee roles.
 
-[LinkedIn](www.linkedin.com/in/dharmendra-saini)
+[LinkedIn](https://www.linkedin.com/in/dharmendra-saini)
